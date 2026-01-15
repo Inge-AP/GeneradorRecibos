@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" type="text/css" href="css/estilos.css" />
+    <script type="text/javascript" src="https://me.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=kpG9VtGm2dv1iidWSXa_1zFjkcATnFacs3_h9wQ6D7sWVfHLFggbUWa3hYRbWiSD5UxxKhL_4UlnaM0JaVZ_ZWsvIE6o-btjx6u9cT_fyXrXtIsl9R9j2M1yTh-W3fVS0NHjvQ9zeAivmuubGZnU3y5u5ERcwsJH5Fp4Xc3bM5K0IhZIajNerM-gaOqFzX7YLzP9CHOqisSO4TiUGP3SHFbkIVrIuNkDQKd_jiRkaSJyL2Oe-TNbA_VAe9r_W0Y66d6BgotdKYr6sIKUqsIEso-6PcsV9lJP5GpQyJdK4MWbkbDLVTnqlDRzO61_g9xfqc8TTgZnHEV_5jKLJu2kJgb4ONo_ukPTAc7JRESGKni5RhdU0Do94QwgXcj6hRXsuM6pcKGrjpOIpbTLi3ObE2R872mlM44R94B-o0FEQT0Tw_4NZOhrcPj4lMWyfUy7R45K-QTlgwdAwhL2VLEB9A8Xsl24ctHbUl6f2TjS11nk-Rw9zUox7aVReFpL3ms1CuL4NEP889vMZ_hv3VA5uyLU5unYtlvgHFSA5TUkXrMVdFAiEk9b4ue0g2BuSSVDYkuo3lfA6rRIPuPCiQuSYG1pOMNZLekm9iZ-B5uVf-l4cpI_1rJE-uMPE-8BFXtNKJkcr98Kd_zj2K-kKzNG94GWDoQMv2ZRg2_1L7zfesK48p9WgClQQtXCH_7ko1LYaSj2kGV5ZvljZiP1FgPmiFFltiUTIj_ZrbogCEBtQXEcLJFBJDJrlgHzxYW-RvVF42GhS0SufXdfivohs_WMgQ" charset="UTF-8"></script><script src="/js/factura.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&display=swap"
+    />
+    <script
+      type="text/javascript"
+      src="https://me.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=q7_r5NbVJlWSS7Xio7CzojnxqNT5CauHPepqAY2fp96PNj1L8m512TnXdewo0p9p1Ud8hjzkw03mcYIl_0zIBzEmqccSf6ekBsRCElTfzQc1m2_AwhqZN4DvPqSF_DJKw2N9aauGlp45_Fo6jl3uAxuWZv0nHFiYinprWSBcwGpFenNldew7KX5UWjfcFBd4WfZGCSZkuilRtce_GWi67sDGhTY4hp3uc25fRVHAjZuOuOsieslxP0YAbulU5OSbPfoQm-z6diS6YV0dhoSgbIPXogZotgMNfZ7-M7CbQL4SrB2mTneV6G1sdYB-4B7T_pXrTfV9a-DGCqA3uDb7mPnI8RzxvWvOGFFPOVk70lV5aGVHYYfbnM9N3f3CQ9x4X9XhAdo7dvWpfFkeJgOGahGn8D4GfnftZwZsWvKxmP0j_UOGYZx20tpzMclCPHAXwXJrSL_70uOGjDDeaouzqx5W8j_7ojYqKnGvzTSpPmlujtO1H3be7qZswOBO2LisQi3Wi1ctd-wYetlD34LiKg3D9I_VKPFmqdeMOk_3zzvu7-KVPP3sU_KYpWEuLbHknlGClAej5EIoGdQgfZpzmH2LIC7KdjlpeLDsaITr7X_xtrxgFT2hah--MpOPUesU-Pg1ENta4TouVuO1N-Anxw2PVb7ShUixTXAccZgiPGel686AEWQ6gpX5pD4Ft8CrX_X7f7X4E3BnWrr-I_a_pcEz2Y2T5tAYmFx7IlaIPnebuDkjXIHP4yBTnHw_P3sdrAHs1tPsjOkXVOUQ6TSLBg"
+      charset="UTF-8"
+    ></script>
+  </head>
+  <body>
+    <div class="background"></div>
+    <div class="content">
+      <h2>RECIBO DE PAGO</h2>
+      <form id="myForm">
+        <div class="form-group">
+          <label for="maestra">NOMBRE MAESTRA</label>
+          <input
+            type="text"
+            id="maestra"
+            name="maestra"
+            oninput="this.value = this.value.toUpperCase()"
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label for="cliente">NOMBRE CLIENTE</label>
+          <input
+            type="text"
+            id="cliente"
+            name="cliente"
+            oninput="this.value = this.value.toUpperCase()"
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label for="direccion">DIRECCION CLIENTE</label>
+          <input
+            type="text"
+            id="direccion"
+            name="direccion"
+            oninput="this.value = this.value.toUpperCase()"
+          />
+        </div>
+        <div class="form-group">
+          <label for="telefono">TELEFONO CLIENTE</label>
+          <input
+            type="text"
+            id="telefono"
+            name="telefono"
+            oninput="this.value = this.value.toUpperCase()"
+          />
+        </div>
+        <div class="form-group">
+          <label for="documento">DOCUMENTO CLIENTE</label>
+          <input
+            type="text"
+            id="documento"
+            name="documento"
+            oninput="this.value = this.value.toUpperCase()"
+          />
+        </div>
+        <div class="form-group">
+          <label for="email">CORREO ELECTRONICO</label>
+          <input type="text" id="email" name="email" />
+        </div>
+        <div class="form-group">
+          <label for="producto">PRODUCTO</label>
+          <input
+            type="text"
+            id="producto"
+            name="producto"
+            oninput="this.value = this.value.toUpperCase()"
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label for="valor">VALOR</label>
+          <input type="number" id="valor" name="valor" required />
+        </div>
+        <div class="form-group">
+          <label for="pais">PAIS</label>
+          <select id="pais" name="pais">
+            <option value="Bolivia">BOLIVIA</option>
+            <option value="Chile">CHILE</option>
+            <option value="Colombia">COLOMBIA</option>
+            <option value="Ecuador">ECUADOR</option>
+            <option value="Mexico">MEXICO</option>
+            <option value="Peru">PERU</option>
+            <option value="Panama">PANAMA</option>
+            <option value="Espana">ESPANA</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <input type="button" value="GENERAR RECIBO" onclick="generatePDF()" />
+        </div>
+      </form>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/1.5.3/jspdf.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/0.5.0-beta4/html2canvas.min.js"></script>
+  </body>
+</html>
